@@ -762,7 +762,7 @@ projects: [
   {
     id: 'uiux-rehlty',
     category: 'uiux',
-    image: 'assets/images/rehlty.jpeg',
+   image: 'assets/images/rehlty.jpeg',
     title: {
       en: 'Rehlty – AI Travel Planning App',
       ar: 'رحلتي – تطبيق تخطيط الرحلات بالذكاء الاصطناعي'
