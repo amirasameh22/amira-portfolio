@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Amira Sameh — AI & Machine Learning Enthusiast with an academic background in Electronics Engineering, complemented by Data Analysis and UI/UX Design."
+  />
+  <title>Amira Sameh | AI &amp; Machine Learning Enthusiast</title>
+
+  <!-- Google Fonts: Outfit & Plus Jakarta Sans (EN), Cairo (AR), JetBrains Mono (Tech labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip to main content for keyboard accessibility -->
+  <a href="#home" class="skip-link" data-i18n="a11y.skipToContent">Skip to main content</a>
+
+  <!-- =====================================================================
+       STICKY NAVIGATION BAR
+       ===================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-container" aria-label="Primary Navigation" data-i18n-aria="nav.ariaLabel">
+      <a href="#home" class="brand-logo" aria-label="Amira Sameh Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect x="2" y="2" width="32" height="32" rx="10" stroke="currentColor" stroke-width="2" />
+            <circle cx="12" cy="24" r="3" fill="#FF8882" />
+            <circle cx="18" cy="11" r="3" fill="#FFC2B4" />
+            <circle cx="24" cy="24" r="3" fill="#9DBEB8" />
+            <path d="M12 24L18 11L24 24M14 20H22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">Amira Sameh</span>
+          <span class="brand-sub" data-i18n="brand.shortRole">AI &amp; ML</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#services" class="nav-link" data-section="services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#packages" class="nav-link" data-section="packages" data-i18n="nav.packages">Packages</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <!-- Controls: Language, Theme, Mobile Menu -->
+      <div class="nav-controls">
+        <button
+          type="button"
+          class="control-btn lang-toggle"
+          id="langToggle"
+          aria-label="Switch Language"
+          data-i18n-aria="controls.langAria"
+        >
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+            <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" stroke="currentColor" stroke-width="1.6" />
+          </svg>
+          <span id="langLabel">AR</span>
+        </button>
+
+        <button
+          type="button"
+          class="control-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle Light or Dark Mode"
+          data-i18n-aria="controls.themeAria"
+        >
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg class="icon-sm icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.8" />
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg class="icon-sm icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.2 14.6A8.5 8.5 0 0 1 9.4 3.8a8.5 8.5 0 1 0 10.8 10.8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Open Navigation Menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          data-i18n-aria="controls.menuAria"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-i18n="nav.about">About</a></li>
+        <li><a href="#education" class="mobile-nav-link" data-i18n="nav.education">Education</a></li>
+        <li><a href="#experience" class="mobile-nav-link" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#certifications" class="mobile-nav-link" data-i18n="nav.certifications">Certifications</a></li>
+        <li><a href="#feedback" class="mobile-nav-link" data-i18n="nav.feedback">Feedback</a></li>
+        <li><a href="#services" class="mobile-nav-link" data-i18n="nav.services">Services</a></li>
+        <li><a href="#packages" class="mobile-nav-link" data-i18n="nav.packages">Packages</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         1. HOME / HERO SECTION (Dark Deep Teal Signature Surface)
+         =================================================================== -->
+    <section class="hero-section section-dark" id="home" aria-labelledby="heroTitle">
+      <!-- Interactive Neural Network Canvas -->
+      <canvas id="neuralCanvas" class="neural-canvas" aria-hidden="true"></canvas>
+      <div class="hero-ambient hero-ambient--coral" aria-hidden="true"></div>
+      <div class="hero-ambient hero-ambient--sage" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">AI &amp; Machine Learning Enthusiast</span>
+          </div>
+
+          <h1 class="hero-title" id="heroTitle" data-i18n="hero.name">Amira Sameh</h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Electronics Engineering Background · AI &amp; ML · Data Analysis · UI/UX Design
+          </p>
+
+          <p class="hero-intro" data-i18n="hero.intro">
+            Electronics Engineering student passionate about Artificial Intelligence, Machine Learning, Data Analytics, and UI/UX Design. I enjoy transforming ideas into intelligent solutions and meaningful digital experiences.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.btnProjects">View My Projects</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero.btnContact">Contact Me</a>
+            <a
+              href="C:\Users\amira\OneDrive\سطح المكتب\بورتوفولييوو\assets\docs\CV.pdf"
+              download="Amira-Sameh-CV-Placeholder.pdf"
+              class="btn btn-outline-light cv-download-trigger"
+              data-i18n="hero.btnCv"
+            >
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 4v11m0 0l-4-4m4 4l4-4M4 18.5h16" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <!-- Subtle Editable Highlights / Placeholders -->
+          <div class="hero-stats" aria-label="Portfolio Highlights" data-i18n-aria="hero.statsAria">
+            <div class="stat-item">
+              <span class="stat-value" data-i18n="hero.stat1Value">[00+]</span>
+              <span class="stat-label" data-i18n="hero.stat1Label">AI &amp; ML Projects (Editable)</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-value" data-i18n="hero.stat2Value">[00+]</span>
+              <span class="stat-label" data-i18n="hero.stat2Label">Data &amp; UI/UX Works (Editable)</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-value" data-i18n="hero.stat3Value">3</span>
+              <span class="stat-label" data-i18n="hero.stat3Label">Core Disciplines</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Photo Placeholder Frame -->
+        <div class="hero-visual reveal">
+          <div class="portrait-stage">
+            <div class="orbit-ring orbit-ring--outer" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-ring--inner" aria-hidden="true"></div>
+
+            <figure class="portrait-card">
+              <!-- Replace src with Amira Sameh's actual portrait photo -->
+              <img
+                src="C:\Users\amira\OneDrive\سطح المكتب\بورتوفولييوو\assets\images\profile.jpg.png"
+                data-i18n-alt="hero.photoAlt"
+                class="portrait-img"
+              />
+            </figure>
+
+            <!-- Floating Specialty Pills -->
+            <div class="float-pill float-pill--ai">
+              <span class="pill-accent pill-accent--coral" aria-hidden="true"></span>
+              <span data-i18n="disciplines.ai">AI &amp; Machine Learning</span>
+            </div>
+            <div class="float-pill float-pill--data">
+              <span class="pill-accent pill-accent--sage" aria-hidden="true"></span>
+              <span data-i18n="disciplines.data">Data Analysis</span>
+            </div>
+            <div class="float-pill float-pill--ux">
+              <span class="pill-accent pill-accent--peach" aria-hidden="true"></span>
+              <span data-i18n="disciplines.uiux">UI/UX Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section" data-i18n-aria="hero.scrollCue">
+        <span class="scroll-mouse" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ===================================================================
+         2. ABOUT SECTION (Light Balanced Surface - Strict Third-Person)
+         =================================================================== -->
+    <section class="section section-light" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="about.eyebrow">Profile Overview</span>
+          <h2 class="section-title" id="aboutTitle" data-i18n="about.title">About Amira Sameh</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative card reveal">
+            <div class="about-role-banner">
+              <span class="role-tag" data-i18n="about.roleBadge">Primary Focus: AI &amp; Machine Learning</span>
+            </div>
+
+            <!-- Strictly third-person wording; never describes owner as a student -->
+            <p class="about-lead" data-i18n="about.p1">
+              Amira Sameh is an AI &amp; Machine Learning Enthusiast with an academic background in Electronics Engineering. Combining structured engineering fundamentals with modern computational intelligence, she focuses on developing practical, interpretable models and technology-driven workflows.
+            </p>
+            <p class="about-body" data-i18n="about.p2">
+              Alongside her primary specialization in Artificial Intelligence and Machine Learning, Amira actively practices Data Analysis and UI/UX Design. This multidisciplinary blend enables her to explore datasets systematically, uncover meaningful patterns, and present technical systems through clear, accessible, and user-centered interfaces.
+            </p>
+
+            <div class="about-actions">
+              <a
+                href="C:\Users\amira\OneDrive\سطح المكتب\بورتوفولييوو\assets\docs\CV.pdf"
+                download="Amira-Sameh-CV-.pdf"
+                class="btn btn-primary cv-download-trigger"
+                data-i18n="about.btnCv"
+              >
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 4v11m0 0l-4-4m4 4l4-4M4 18.5h16" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Download CV</span>
+              </a>
+              <a href="#contact" class="btn btn-outline-dark" data-i18n="about.btnConnect">Get in Touch</a>
+            </div>
+          </div>
+
+          <div class="about-pillars reveal">
+            <article class="pillar-card pillar-card--primary">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6l2.1 2.1m0-12.8l-2.1 2.1m-8.6 8.6l-2.1 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </div>
+              <div>
+                <span class="pillar-tag" data-i18n="about.pillar1Tag">Primary Specialization</span>
+                <h3 data-i18n="about.pillar1Title">AI &amp; Machine Learning</h3>
+                <p data-i18n="about.pillar1Desc">Model experimentation, intelligent automation, supervised &amp; unsupervised learning workflows, and applied AI problem-solving.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon pillar-icon--sage" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 19h16M7 15v-4M12 15V7M17 15v-6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="about.pillar2Title">Data Analysis</h3>
+                <p data-i18n="about.pillar2Desc">Exploratory data analysis, structured cleaning, visual storytelling, and metric-driven insight generation.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon pillar-icon--peach" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M4 9h16M9 9v11" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="about.pillar3Title">UI/UX Design</h3>
+                <p data-i18n="about.pillar3Desc">User flows, wireframing, visual hierarchy, interactive prototyping, and cohesive design systems.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon pillar-icon--teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="7" y="7" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="about.pillar4Title">Electronics Engineering</h3>
+                <p data-i18n="about.pillar4Desc">Analytical hardware-software grounding, mathematical modeling, signal logic, and systems thinking.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. EDUCATION SECTION
+         =================================================================== -->
+    <section class="section section-tinted" id="education" aria-labelledby="educationTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="education.eyebrow">Academic Background</span>
+          <h2 class="section-title" id="educationTitle" data-i18n="education.title">Education</h2>
+        </div>
+
+        <article class="education-card card reveal">
+          <div class="education-accent" aria-hidden="true">
+            <div class="edu-emblem">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M3 9l9-4 9 4-9 4-9-4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M6 11v5c0 1.8 2.7 3 6 3s6-1.2 6-3v-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="education-body">
+            <div class="education-top">
+              <div>
+                <span class="editable-badge" data-i18n="common.editableSlot">Editable Academic Record</span>
+                <h3 class="education-degree" data-i18n="education.degree">Electronics Engineering</h3>
+                <p class="education-university" data-i18n="education.university">Horus University – Faculty of Engineering</p>
+              </div>
+              <div class="education-year">
+                <span class="year-label" data-i18n="education.gradLabel">Study Period</span>
+                <span class="year-value" data-i18n="education.gradYear">[2022 — 2027]</span>
+              </div>
+            </div>
+
+            <div class="education-details">
+              <h4 data-i18n="education.detailsHeading">Additional Academic Details</h4>
+              <p data-i18n="education.detailsBody">
+                [Developing a strong foundation in engineering principles, analytical thinking, mathematical modeling, and hardware-software systems, with an interest in applying these skills to Artificial Intelligence and Machine Learning.]
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. Training & Programs (DEPI, NTI UI/UX, Huawei Cloud)
+         =================================================================== -->
+    <section class="section section-light" id="experience" aria-labelledby="experienceTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="experience.eyebrow">Training &amp; Programs</span>
+          <h2 class="section-title" id="experienceTitle" data-i18n="experience.title">Experience</h2>
+          <p class="section-desc" data-i18n="experience.subtitle">
+            Structured technical training and multidisciplinary development programs. All program titles, durations, and outcomes are formatted as editable placeholders.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Card 1: DEPI -->
+          <article class="exp-card card reveal">
+            <div class="exp-header">
+              <!-- Optional logo slot: replace div with <img src="assets/images/depi-logo.png" alt="DEPI logo"> -->
+              <div class="org-logo org-logo--coral" aria-label="DEPI Logo Placeholder">
+                <span>DEPI</span>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-date" data-i18n="experience.depi.date">july – Decamber</span>
+                <h3 class="exp-org" data-i18n="experience.depi.org">Digital Egypt Pioneers Initiative (DEPI)</h3>
+              </div>
+            </div>
+            <p class="exp-program" data-i18n="experience.depi.program">Artificial Intelligence & Machine Learning Track</p>
+            <p class="exp-desc" data-i18n="experience.depi.desc">
+              Completed comprehensive technical training covering Python programming, mathematics for machine learning, data preprocessing and visualization, machine learning techniques, deep learning, Natural Language Processing, and Computer Vision. The program also covered Prompt Engineering, Azure AI, MLOps tools, MLflow, and Hugging Face, with a focus on applying knowledge through a capstone project.
+            </p>
+            <div class="exp-skills-wrap">
+              <span class="exp-skills-label" data-i18n="experience.skillsLabel">Skills Gained</span>
+              <ul class="tag-list">
+                <li class="tag" data-i18n="experience.depi.skill1">Python & Data Science</li>
+                <li class="tag" data-i18n="experience.depi.skill2">Machine Learning & Deep Learning</li>
+               <li class="tag" data-i18n="experience.depi.skill3">NLP & Computer Vision</li>
+               <li class="tag">Prompt Engineering</li>
+               <li class="tag">Azure AI</li>
+               <li class="tag">MLOps & MLflow</li>
+               <li class="tag">Hugging Face</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card 2: NTI UI/UX Design -->
+          <article class="exp-card card reveal">
+            <div class="exp-header">
+              <!-- Optional logo slot: replace div with <img src="assets/images/nti-logo.png" alt="NTI logo"> -->
+              <div class="org-logo org-logo--peach" aria-label="NTI Logo Placeholder">
+                <span>NTI</span>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-date" data-i18n="experience.nti.date">[Start Date – End Date / Duration]</span>
+                <h3 class="exp-org" data-i18n="experience.nti.org">National Telecommunication Institute (NTI)</h3>
+              </div>
+            </div>
+            <p class="exp-program" data-i18n="experience.nti.program">UI/UX Design Training Program</p>
+            <p class="exp-desc" data-i18n="experience.nti.desc">
+              [Editable description covering user research methodologies, wireframing, visual systems, interactive prototyping, and usability testing practice.]
+            </p>
+            <div class="exp-skills-wrap">
+              <span class="exp-skills-label" data-i18n="experience.skillsLabel">Skills Gained</span>
+              <ul class="tag-list">
+                <li class="tag" data-i18n="experience.nti.skill1">[User Research]</li>
+                <li class="tag" data-i18n="experience.nti.skill2">[Wireframing &amp; Prototyping]</li>
+                <li class="tag" data-i18n="experience.nti.skill3">[Design Systems]</li>
+              </ul>
+            </div>
+          </article>
+
+        
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. SKILLS SECTION (4 Categories, No Arbitrary Percentages)
+         =================================================================== -->
+    <section class="section section-dark" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="skills.eyebrow">Capabilities Matrix</span>
+          <h2 class="section-title" id="skillsTitle" data-i18n="skills.title">Skills &amp; Competencies</h2>
+          <p class="section-desc" data-i18n="skills.subtitle">
+            Organized across four core pillars with editable focus levels instead of arbitrary percentages. Update skill names and tiers directly in script.js.
+          </p>
+        </div>
+
+        <!-- Rendered dynamically from PORTFOLIO_DATA.skills in script.js -->
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. PROJECTS SECTION (3 Independent Subsections)
+         =================================================================== -->
+    <section class="section section-light" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="projects.eyebrow">Selected &amp; Upcoming Work</span>
+          <h2 class="section-title" id="projectsTitle" data-i18n="projects.title">Projects</h2>
+          <p class="section-desc" data-i18n="projects.subtitle">
+            Three independent project collections across AI &amp; Machine Learning, Data Analysis, and UI/UX Design. Click "View Project" on any card to inspect the full case study template.
+          </p>
+        </div>
+
+        <!-- Filter / Quick-Focus Controls (defaults to showing all 3 independent subsections) -->
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by discipline" data-i18n-aria="projects.filterAria">
+          <button type="button" class="filter-btn active" data-project-filter="all" data-i18n="projects.filterAll">All Disciplines</button>
+          <button type="button" class="filter-btn" data-project-filter="ai" data-i18n="disciplines.ai">AI &amp; Machine Learning</button>
+          <button type="button" class="filter-btn" data-project-filter="data" data-i18n="disciplines.data">Data Analysis</button>
+          <button type="button" class="filter-btn" data-project-filter="uiux" data-i18n="disciplines.uiux">UI/UX Design</button>
+        </div>
+
+        <!-- Three Independent Project Subsections rendered cleanly via script.js -->
+        <div class="projects-subsections" id="projectsContainer"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. CERTIFICATIONS SECTION (Elegant Empty State)
+         =================================================================== -->
+    <section class="section section-tinted" id="certifications" aria-labelledby="certificationsTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="certifications.eyebrow">Verified Credentials</span>
+          <h2 class="section-title" id="certificationsTitle" data-i18n="certifications.title">Certifications</h2>
+        </div>
+
+        <!-- Empty State Container (easily replaced with .cert-grid when certificates are added) -->
+        <div class="empty-state-card card reveal" id="certificationsEmptyState">
+          <div class="empty-state-visual" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <rect x="8" y="12" width="48" height="34" rx="6" stroke="currentColor" stroke-width="2" />
+              <path d="M18 24h28M18 32h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <circle cx="46" cy="40" r="8" fill="#FF8882" fill-opacity="0.2" stroke="#FF8882" stroke-width="2" />
+              <path d="M43 49v7l3-2 3 2v-7" stroke="#FF8882" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="empty-state-content">
+            <span class="editable-badge" data-i18n="certifications.emptyBadge">Ready for Credentials</span>
+            <h3 data-i18n="certifications.emptyTitle">Certifications Showcase — Coming Soon</h3>
+            <p data-i18n="certifications.emptyDesc">
+              This section is intentionally kept clean until verified certificates are added. It is structured to display certificate titles, issuing organizations, completion dates, and certificate image previews.
+            </p>
+            <div class="schema-preview" aria-label="Future certificate card fields">
+              <span data-i18n="certifications.fieldTitle">Certificate Title</span>
+              <span data-i18n="certifications.fieldIssuer">Issuing Organization</span>
+              <span data-i18n="certifications.fieldDate">Issue Date</span>
+              <span data-i18n="certifications.fieldImage">Certificate Image</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. FEEDBACK / TESTIMONIALS SECTION (Tasteful Placeholder)
+         =================================================================== -->
+    <section class="section section-light" id="feedback" aria-labelledby="feedbackTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="feedback.eyebrow">Endorsements &amp; Notes</span>
+          <h2 class="section-title" id="feedbackTitle" data-i18n="feedback.title">Client &amp; Collaborator Feedback</h2>
+        </div>
+
+        <div class="feedback-placeholder card reveal">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <div class="feedback-placeholder-body">
+            <span class="editable-badge" data-i18n="feedback.badge">Testimonials Placeholder</span>
+            <h3 data-i18n="feedback.placeholderTitle">Dedicated Space for Authentic Reviews</h3>
+            <p data-i18n="feedback.placeholderDesc">
+              No fabricated testimonials are displayed here. This section is prepared to highlight genuine feedback from clients, collaborators, and mentors as projects and engagements conclude.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         9. SERVICES SECTION
+         =================================================================== -->
+    <section class="section section-dark" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="services.eyebrow">How Amira Can Help</span>
+          <h2 class="section-title" id="servicesTitle" data-i18n="services.title">Services</h2>
+          <p class="section-desc" data-i18n="services.subtitle">
+            Multidisciplinary offerings led by AI &amp; Machine Learning, supported by Data Analysis and UI/UX Design.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1: AI & Machine Learning (Primary) -->
+          <article class="service-card service-card--featured reveal">
+            <div class="service-top">
+              <span class="service-pill service-pill--coral" data-i18n="services.ai.tag">Primary Specialization</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="6" cy="7" r="2.2" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="6" cy="17" r="2.2" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="18" cy="12" r="2.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8.2 7.8l7.5 3.3M8.2 16.2l7.5-3.3" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </div>
+            </div>
+            <h3 data-i18n="services.ai.title">AI &amp; Machine Learning Solutions</h3>
+            <p data-i18n="services.ai.desc">
+              Design, experimentation, and evaluation of machine learning pipelines tailored to classification, prediction, and intelligent automation tasks.
+            </p>
+            <div class="service-deliverables">
+              <h4 data-i18n="services.deliverablesLabel">Key Deliverables</h4>
+              <ul>
+                <li data-i18n="services.ai.d1">Problem framing &amp; data preprocessing pipeline</li>
+                <li data-i18n="services.ai.d2">Model training, tuning &amp; comparative evaluation</li>
+                <li data-i18n="services.ai.d3">Reproducible notebooks &amp; technical documentation</li>
+                <li data-i18n="services.ai.d4">[Additional Deliverable — Editable]</li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              class="btn btn-primary service-inquire-btn"
+              data-inquiry-key="services.ai.title"
+              data-i18n="services.inquireBtn"
+            >
+              Inquire About Service
+            </button>
+          </article>
+
+          <!-- Service 2: Data Analysis -->
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-pill service-pill--sage" data-i18n="services.data.tag">Analytics &amp; Reporting</span>
+              <div class="service-icon service-icon--sage" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 19h16M6.5 15V10M12 15V6M17.5 15v-3.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+            <h3 data-i18n="services.data.title">Data Analysis &amp; Visualization</h3>
+            <p data-i18n="services.data.desc">
+              Transforming raw datasets into structured insights, clear visual narratives, and decision-ready analytical summaries.
+            </p>
+            <div class="service-deliverables">
+              <h4 data-i18n="services.deliverablesLabel">Key Deliverables</h4>
+              <ul>
+                <li data-i18n="services.data.d1">Data cleaning, validation &amp; exploratory analysis</li>
+                <li data-i18n="services.data.d2">Interactive charts &amp; KPI dashboard layouts</li>
+                <li data-i18n="services.data.d3">Executive insight summary &amp; recommendations</li>
+                <li data-i18n="services.data.d4">[Additional Deliverable — Editable]</li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              class="btn btn-outline-light service-inquire-btn"
+              data-inquiry-key="services.data.title"
+              data-i18n="services.inquireBtn"
+            >
+              Inquire About Service
+            </button>
+          </article>
+
+          <!-- Service 3: UI/UX Design -->
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-pill service-pill--peach" data-i18n="services.uiux.tag">Product &amp; Interface</span>
+              <div class="service-icon service-icon--peach" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="5" width="16" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M9 5v14M9 11h11" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </div>
+            </div>
+            <h3 data-i18n="services.uiux.title">UI/UX Design &amp; Prototyping</h3>
+            <p data-i18n="services.uiux.desc">
+              Crafting intuitive user journeys, clean interface systems, and clickable prototypes built around usability and visual clarity.
+            </p>
+            <div class="service-deliverables">
+              <h4 data-i18n="services.deliverablesLabel">Key Deliverables</h4>
+              <ul>
+                <li data-i18n="services.uiux.d1">User flows, information architecture &amp; wireframes</li>
+                <li data-i18n="services.uiux.d2">High-fidelity UI screens &amp; design tokens</li>
+                <li data-i18n="services.uiux.d3">Interactive Figma prototype &amp; handoff notes</li>
+                <li data-i18n="services.uiux.d4">[Additional Deliverable — Editable]</li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              class="btn btn-outline-light service-inquire-btn"
+              data-inquiry-key="services.uiux.title"
+              data-i18n="services.inquireBtn"
+            >
+              Inquire About Service
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         10. PLANNING – SERVICE PACKAGES SECTION
+         =================================================================== -->
+    <section class="section section-light" id="packages" aria-labelledby="packagesTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="packages.eyebrow">Planning &amp; Scope Options</span>
+          <h2 class="section-title" id="packagesTitle" data-i18n="packages.title">Planning – Service Packages</h2>
+          <p class="section-desc" data-i18n="packages.subtitle">
+            Flexible package templates organized by discipline. Prices, timelines, and deliverables are editable placeholders until scopes are finalized.
+          </p>
+        </div>
+
+        <!-- Discipline Tabs for Packages -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Service package categories" data-i18n-aria="packages.tabsAria">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-package-filter="ai" data-i18n="packages.tabAi">AI &amp; ML Packages</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-package-filter="data" data-i18n="packages.tabData">Data Analysis Packages</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-package-filter="uiux" data-i18n="packages.tabUiux">UI/UX Design Packages</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-package-filter="all" data-i18n="packages.tabAll">Show All</button>
+        </div>
+
+        <!-- Rendered dynamically from PORTFOLIO_DATA.packages in script.js -->
+        <div class="packages-wrapper" id="packagesContainer"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         11. GET IN CONTACT SECTION
+         =================================================================== -->
+    <section class="section section-tinted" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="contact.eyebrow">Start a Conversation</span>
+          <h2 class="section-title" id="contactTitle" data-i18n="contact.title">Get in Contact</h2>
+          <p class="section-desc" data-i18n="contact.subtitle">
+            Reach out for AI &amp; Machine Learning collaborations, Data Analysis work, UI/UX Design inquiries, or general professional networking.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info & Social Placeholders -->
+          <div class="contact-info-col reveal">
+            <div class="contact-card card">
+              <h3 data-i18n="contact.directTitle">Direct Channels</h3>
+              <p class="contact-note" data-i18n="contact.directDesc">
+                Update your Email, LinkedIn, and GitHub details in PORTFOLIO_CONFIG inside script.js.
+              </p>
+
+              <ul class="contact-channels">
+                <li class="channel-item">
+                  <div class="channel-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+                      <path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                  </div>
+                  <div class="channel-body">
+                    <span class="channel-label" data-i18n="contact.emailLabel">Email</span>
+                    <a href="mailto:amira.sameh.placeholder@example.com" id="contactEmailLink" class="channel-value">
+                      [amira.sameh@example.com — Editable]
+                    </a>
+                  </div>
+                  <button
+                    type="button"
+                    class="icon-action-btn"
+                    id="copyEmailBtn"
+                    aria-label="Copy Email Address"
+                    data-i18n-aria="contact.copyEmailAria"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="1.8" />
+                    </svg>
+                  </button>
+                </li>
+
+                <li class="channel-item">
+                  <div class="channel-icon channel-icon--sage" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.8" />
+                      <path d="M8 10v6M8 7.5v.5M12 16v-3.5a2 2 0 0 1 4 0V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                  </div>
+                  <div class="channel-body">
+                    <span class="channel-label" data-i18n="contact.linkedinLabel">LinkedIn</span>
+                    <a href="#contact" id="contactLinkedinLink" class="channel-value" target="_blank" rel="noopener noreferrer">
+                      [linkedin.com/in/amira-sameh — Editable]
+                    </a>
+                  </div>
+                </li>
+
+                <li class="channel-item">
+                  <div class="channel-icon channel-icon--peach" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M9 19c-4 1.2-4-2-5.5-2.5m11 4.5v-3.5c0-1 .3-1.8.8-2.2 2.7-.3 5.5-1.3 5.5-6a4.7 4.7 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.3 1.2a11.4 11.4 0 0 0-6 0C7.8 3.6 6.8 3.9 6.8 3.9a4.3 4.3 0 0 0-.1 3.2A4.7 4.7 0 0 0 5.4 10.3c0 4.7 2.8 5.7 5.5 6 .5.4.8 1.2.8 2.2V21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <div class="channel-body">
+                    <span class="channel-label" data-i18n="contact.githubLabel">GitHub</span>
+                    <a href="#contact" id="contactGithubLink" class="channel-value" target="_blank" rel="noopener noreferrer">
+                      [github.com/amira-sameh — Editable]
+                    </a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contact Form with Honest Static/Backend Feedback -->
+          <div class="contact-form-col reveal">
+            <form class="contact-form card" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName" data-i18n="contact.form.nameLabel">Full Name</label>
+                  <input
+                    type="text"
+                    id="contactName"
+                    name="name"
+                    required
+                    autocomplete="name"
+                    placeholder="Your name"
+                    data-i18n-placeholder="contact.form.namePlaceholder"
+                  />
+                  <span class="field-error" id="errorName" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactEmail" data-i18n="contact.form.emailLabel">Email Address</label>
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    name="email"
+                    required
+                    autocomplete="email"
+                    placeholder="name@example.com"
+                    data-i18n-placeholder="contact.form.emailPlaceholder"
+                  />
+                  <span class="field-error" id="errorEmail" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject" data-i18n="contact.form.subjectLabel">Subject</label>
+                <input
+                  type="text"
+                  id="contactSubject"
+                  name="subject"
+                  required
+                  placeholder="Project inquiry, service package, or collaboration"
+                  data-i18n-placeholder="contact.form.subjectPlaceholder"
+                />
+                <span class="field-error" id="errorSubject" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage" data-i18n="contact.form.messageLabel">Message</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Share brief details about your project, timeline, or question..."
+                  data-i18n-placeholder="contact.form.messagePlaceholder"
+                ></textarea>
+                <span class="field-error" id="errorMessage" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="contactSubmitBtn" data-i18n="contact.form.submitBtn">
+                  Send Message
+                </button>
+              </div>
+
+              <!-- Form Status Banner (never fakes delivery when no backend is configured) -->
+              <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer section-dark">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-name" data-i18n="brand.name">Amira Sameh</span>
+        <p class="footer-tagline" data-i18n="footer.tagline">
+          AI &amp; Machine Learning Enthusiast · Electronics Engineering · Data Analysis · UI/UX Design
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation" data-i18n-aria="footer.navAria">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#packages" data-i18n="nav.packages">Packages</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">© 2026 Amira Sameh. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       PROJECT / CASE STUDY MODAL
+       ===================================================================== -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal" data-i18n-aria="modal.closeAria">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img src="" alt="" id="modalProjectImg" />
+        <span class="modal-category-badge" id="modalCategoryBadge"></span>
+      </div>
+
+      <div class="modal-body">
+        <h3 class="modal-title" id="modalProjectTitle"></h3>
+        <p class="modal-summary" id="modalProjectDesc"></p>
+
+        <div class="modal-case-study" id="modalCaseStudy"></div>
+
+        <div class="modal-tools">
+          <h4 data-i18n="modal.toolsHeading">Tools &amp; Technologies</h4>
+          <ul class="tag-list" id="modalToolsList"></ul>
+        </div>
+
+        <div class="modal-links" id="modalLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification (for copy email / CV placeholder notice) -->
+  <div class="toast" id="toastNotice" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

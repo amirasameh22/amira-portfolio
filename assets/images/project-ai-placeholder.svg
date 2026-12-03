@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="aiBg" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#194350"/>
+      <stop offset="100%" stop-color="#0E2730"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" rx="20" fill="url(#aiBg)"/>
+  <circle cx="520" cy="70" r="140" fill="#FF8882" fill-opacity="0.14"/>
+  <circle cx="110" cy="310" r="120" fill="#9DBEB8" fill-opacity="0.12"/>
+
+  <!-- Neural network graph motif -->
+  <g stroke="#9DBEB8" stroke-opacity="0.45" stroke-width="1.6">
+    <line x1="140" y1="110" x2="270" y2="95"/>
+    <line x1="140" y1="110" x2="270" y2="190"/>
+    <line x1="140" y1="190" x2="270" y2="95"/>
+    <line x1="140" y1="190" x2="270" y2="190"/>
+    <line x1="140" y1="190" x2="270" y2="285"/>
+    <line x1="140" y1="270" x2="270" y2="190"/>
+    <line x1="140" y1="270" x2="270" y2="285"/>
+
+    <line x1="270" y1="95" x2="400" y2="140"/>
+    <line x1="270" y1="190" x2="400" y2="140"/>
+    <line x1="270" y1="190" x2="400" y2="240"/>
+    <line x1="270" y1="285" x2="400" y2="240"/>
+
+    <line x1="400" y1="140" x2="510" y2="190"/>
+    <line x1="400" y1="240" x2="510" y2="190"/>
+  </g>
+
+  <g>
+    <circle cx="140" cy="110" r="11" fill="#194350" stroke="#9DBEB8" stroke-width="2.5"/>
+    <circle cx="140" cy="190" r="11" fill="#194350" stroke="#9DBEB8" stroke-width="2.5"/>
+    <circle cx="140" cy="270" r="11" fill="#194350" stroke="#9DBEB8" stroke-width="2.5"/>
+
+    <circle cx="270" cy="95" r="13" fill="#194350" stroke="#FFC2B4" stroke-width="2.5"/>
+    <circle cx="270" cy="190" r="15" fill="#FF8882" fill-opacity="0.25" stroke="#FF8882" stroke-width="2.5"/>
+    <circle cx="270" cy="285" r="13" fill="#194350" stroke="#FFC2B4" stroke-width="2.5"/>
+
+    <circle cx="400" cy="140" r="13" fill="#194350" stroke="#FF8882" stroke-width="2.5"/>
+    <circle cx="400" cy="240" r="13" fill="#194350" stroke="#FF8882" stroke-width="2.5"/>
+
+    <circle cx="510" cy="190" r="18" fill="#FF8882" fill-opacity="0.22" stroke="#FFC2B4" stroke-width="3"/>
+    <circle cx="510" cy="190" r="7" fill="#FF8882"/>
+  </g>
+
+  <rect x="24" y="24" width="168" height="32" rx="16" fill="#0B1F26" fill-opacity="0.75" stroke="#FF8882" stroke-opacity="0.5"/>
+  <text x="108" y="45" text-anchor="middle" fill="#FFC2B4" font-family="system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="1">AI &amp; ML PREVIEW</text>
+</svg>

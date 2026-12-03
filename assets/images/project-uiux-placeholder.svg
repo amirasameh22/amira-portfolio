@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="uiBg" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#194350"/>
+      <stop offset="100%" stop-color="#225767"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" rx="20" fill="url(#uiBg)"/>
+  <circle cx="510" cy="90" r="130" fill="#FFC2B4" fill-opacity="0.16"/>
+
+  <!-- Wireframe & UI artboard mockups -->
+  <rect x="85" y="92" width="290" height="218" rx="16" fill="#0F2A33" stroke="#FFC2B4" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="110" cy="114" r="5" fill="#FF8882"/>
+  <circle cx="128" cy="114" r="5" fill="#FFC2B4"/>
+  <circle cx="146" cy="114" r="5" fill="#9DBEB8"/>
+  <rect x="108" y="136" width="140" height="16" rx="8" fill="#FFC2B4" fill-opacity="0.75"/>
+  <rect x="108" y="164" width="244" height="10" rx="5" fill="#9DBEB8" fill-opacity="0.35"/>
+  <rect x="108" y="182" width="196" height="10" rx="5" fill="#9DBEB8" fill-opacity="0.25"/>
+  <rect x="108" y="210" width="112" height="74" rx="12" fill="#194350" stroke="#9DBEB8" stroke-opacity="0.4"/>
+  <rect x="234" y="210" width="118" height="74" rx="12" fill="#FF8882" fill-opacity="0.22" stroke="#FF8882" stroke-opacity="0.5"/>
+
+  <!-- Overlapping mobile frame -->
+  <rect x="415" y="106" width="136" height="214" rx="22" fill="#112F38" stroke="#9DBEB8" stroke-opacity="0.6" stroke-width="2"/>
+  <rect x="462" y="118" width="42" height="5" rx="2.5" fill="#9DBEB8" fill-opacity="0.5"/>
+  <circle cx="483" cy="170" r="24" fill="#FFC2B4" fill-opacity="0.22" stroke="#FFC2B4" stroke-width="2"/>
+  <rect x="437" y="212" width="92" height="12" rx="6" fill="#FFC2B4" fill-opacity="0.6"/>
+  <rect x="447" y="234" width="72" height="8" rx="4" fill="#9DBEB8" fill-opacity="0.4"/>
+  <rect x="437" y="264" width="92" height="30" rx="15" fill="#FF8882" fill-opacity="0.85"/>
+
+  <rect x="24" y="24" width="182" height="32" rx="16" fill="#0B1F26" fill-opacity="0.75" stroke="#FFC2B4" stroke-opacity="0.5"/>
+  <text x="115" y="45" text-anchor="middle" fill="#FFC2B4" font-family="system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="1">UI / UX DESIGN PREVIEW</text>
+</svg>
